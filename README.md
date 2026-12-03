@@ -1,15 +1,17 @@
 # Sitio informativo de GTA Clips Studio
 
-Este directorio contiene un sitio estático separado de la aplicación local para preparar información pública, privacidad y términos. No contiene la app, base de datos, vídeos ni credenciales.
+Este repositorio público contiene únicamente los archivos estáticos del sitio informativo de GTA Clips Studio. No contiene la aplicación principal, base de datos, vídeos ni credenciales.
 
-## Antes de publicarlo
+## Páginas
 
-1. Revisa el borrador de privacidad y los términos. La política debe describir exactamente los datos tratados por la versión publicada.
-3. La aplicación principal todavía es local, no tiene autenticación de usuarios y no debe publicarse exponiendo su servidor/API.
-4. TikTok exige sitio oficial plenamente desarrollado, enlaces visibles a privacidad y términos, icono claro, configuración de plataforma y vídeo de demostración en Sandbox. Este sitio informativo ayuda a preparar las páginas y no garantiza que TikTok apruebe la app.
+- Información: https://alex89988989.github.io/gta-clips-studio-legal/
+- Privacidad: https://alex89988989.github.io/gta-clips-studio-legal/privacy.html
+- Términos: https://alex89988989.github.io/gta-clips-studio-legal/terms.html
 
-## Publicación gratuita con GitHub Pages
+Los documentos describen la versión local actual y deben actualizarse si cambia el producto, sus integraciones o el tratamiento de datos. No constituyen una certificación de cumplimiento legal.
 
-GitHub Pages puede ofrecer una URL HTTPS `https://<usuario>.github.io/<repositorio>/` sin comprar dominio. Publica **solo los archivos de este directorio** en un repositorio público nuevo, activa Pages desde la rama `main` y la carpeta raíz, y espera a que GitHub indique la URL publicada. No publiques la carpeta completa del proyecto ni `.env`, bases de datos o archivos privados.
+## Estado de la integración con TikTok
 
-GitHub Pages publica el contenido en Internet. No se ha creado ni publicado ningún repositorio desde este proyecto.
+La aplicación principal funciona localmente y no ofrece cuentas alojadas ni un servicio público multiusuario. La guía oficial de TikTok para revisión requiere un sitio externo plenamente desarrollado y dice que las apps de uso privado/personal o todavía en desarrollo no se aprueban. Por tanto, publicar estas páginas no garantiza la aprobación; el producto y la integración deben cumplir esos requisitos antes de solicitarla.
+
+No publiques aquí la aplicación completa, archivos de credenciales, claves de API, base de datos ni grabaciones de vídeo.
